@@ -40,12 +40,12 @@ witnessed a dip in the conversion rate, presumably due to ad fatigue, causing di
 - Investigate optimal exposure levels: Evaluate whether higher-performing exposure levels can be targeted without increasing ad frequency excessively, as the decline in conversion from high to very high exposure may indicate potential ad fatigue and diminishing returns from additional exposure.
 - Optimize campaign timing: Focus on increased campaign activity around higher-performing days, while continuing to monitor conversion and user response.
 
-## Dashboard
-[Dashboard](screenshots/Dashboard.png)
+- ## Dashboard
+[Dashboard](https://github.com/Samadrita-2002/Marketing-AB-Testing-Analysis/blob/main/Dashboard.png)
 
 ## Files
-- `notebooks/marketing_ab_testing.py` — data cleaning, hypothesis testing
-- (The cleaned dataset could not be uploaded due to its large file size)
-- `sql/ab_testing_queries.sql` — analysis queries
-- `excel/SQL query results_pivot tables.xlxs` — queries outputs and pivot table combined
-- `dashboard/Market_AB_Testing_Dashboard.pdf` — Power BI dashboard
+- The cleaned dataset could not be uploaded due to its large file size
+- [Python: data cleaning, hypothesis testing](https://github.com/Samadrita-2002/Marketing-AB-Testing-Analysis/blob/main/marketing_ab_testing.py)
+- [SQL: analysis queries](https://github.com/Samadrita-2002/Marketing-AB-Testing-Analysis/blob/main/ab_testing_queries.sql)
+- [Queries outputs and pivot table](https://github.com/Samadrita-2002/Marketing-AB-Testing-Analysis/blob/main/SQL%20query%20results_pivot%20tables.xlsx)
+- [Power BI file](https://github.com/Samadrita-2002/Marketing-AB-Testing-Analysis/blob/main/Market_AB_Testing_Dashboard.pdf)
