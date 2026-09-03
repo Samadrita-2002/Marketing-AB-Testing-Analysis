@@ -116,5 +116,5 @@ print(exposure_conversion)
 df.to_csv("cleaned_dataset.csv", index=False)
 
 from sqlalchemy import create_engine
-engine = create_engine('mysql+pymysql://root:thousand@localhost/market_ab_testing_queries')
+engine = create_engine('mysql+pymysql://root:password@localhost/market_ab_testing_queries')
 df.to_sql('ab_test', engine, if_exists='replace', index=False)
